@@ -17,7 +17,7 @@ Colección de utilidades en Python orientadas a automatizar tareas operativas, c
 
 1. Clona el repositorio:
    ```bash
-   git clone [https://github.com/Luis-Cabrera-healthtech/Scripts-Gestion-Salud.git](https://github.com/Luis-Cabrera-healthtech/Scripts-Gestion-Salud.git)
+   git clone https://github.com/Luis-Cabrera-healthtech/Scripts-Gestion-Salud.git
    cd Scripts-Gestion-Salud
    ```
 
